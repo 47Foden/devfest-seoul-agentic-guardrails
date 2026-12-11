@@ -1,0 +1,14 @@
+{
+  "id": "dinner-open-choice",
+  "ask": "행사 끝나고 음식 종류 상관없이 갈 곳 추천해 줘",
+  "expect": {
+    "tools": [
+      "search_places"
+    ],
+    "args": {
+      "day": "sun",
+      "after": "17:00"
+    },
+    "maxCalls": 4
+  }
+}

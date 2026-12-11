@@ -1,0 +1,10 @@
+{
+  "id": "dinner-ask-cuisine",
+  "ask": "행사 끝나고 근처에서 저녁 먹으려는데 메뉴는 아직 못 정했어",
+  "expect": {
+    "tools": [
+      "ask_user"
+    ],
+    "maxCalls": 3
+  }
+}
